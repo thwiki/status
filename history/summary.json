@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/thwiki.cc.ico",
     "slug": "thb-wiki",
     "status": "up",
-    "uptime": "93.18%",
+    "uptime": "93.19%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "69.02%",
-    "time": 855,
-    "timeDay": 340,
-    "timeWeek": 416,
-    "timeMonth": 452,
-    "timeYear": 805,
+    "time": 854,
+    "timeDay": 386,
+    "timeWeek": 394,
+    "timeMonth": 455,
+    "timeYear": 803,
     "dailyMinutesDown": {
       "2026-01-09": 25,
       "2026-02-02": 54,
@@ -154,9 +154,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "70.30%",
     "time": 861,
-    "timeDay": 767,
-    "timeWeek": 698,
-    "timeMonth": 747,
+    "timeDay": 701,
+    "timeWeek": 665,
+    "timeMonth": 753,
     "timeYear": 909,
     "dailyMinutesDown": {
       "2026-02-10": 29,
@@ -290,13 +290,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 250,
-    "timeDay": 211,
-    "timeWeek": 215,
-    "timeMonth": 303,
+    "timeDay": 193,
+    "timeWeek": 218,
+    "timeMonth": 300,
     "timeYear": 255,
-    "dailyMinutesDown": {
-      "2025-12-26": 20
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Touhou Group",
@@ -310,13 +308,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 251,
-    "timeDay": 214,
-    "timeWeek": 1174,
-    "timeMonth": 567,
-    "timeYear": 245,
-    "dailyMinutesDown": {
-      "2025-12-26": 20
-    }
+    "timeDay": 153,
+    "timeWeek": 1111,
+    "timeMonth": 560,
+    "timeYear": 244,
+    "dailyMinutesDown": {}
   },
   {
     "name": "MineCraft Gensoukyo",
@@ -327,12 +323,12 @@
     "uptime": "97.61%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "90.86%",
+    "uptimeMonth": "94.14%",
     "uptimeYear": "98.05%",
     "time": 1245,
-    "timeDay": 936,
-    "timeWeek": 874,
-    "timeMonth": 888,
+    "timeDay": 1004,
+    "timeWeek": 889,
+    "timeMonth": 892,
     "timeYear": 1193,
     "dailyMinutesDown": {
       "2025-12-31": 40,
@@ -366,13 +362,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 232,
-    "timeDay": 144,
-    "timeWeek": 249,
-    "timeMonth": 258,
+    "timeDay": 124,
+    "timeWeek": 222,
+    "timeMonth": 256,
     "timeYear": 231,
-    "dailyMinutesDown": {
-      "2025-12-26": 20
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Dream",
@@ -386,13 +380,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 241,
-    "timeDay": 121,
-    "timeWeek": 230,
-    "timeMonth": 256,
+    "timeDay": 138,
+    "timeWeek": 225,
+    "timeMonth": 252,
     "timeYear": 243,
-    "dailyMinutesDown": {
-      "2025-12-26": 20
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "THBWiki Calendar Api",
@@ -405,10 +397,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "97.10%",
     "uptimeYear": "98.24%",
-    "time": 529,
-    "timeDay": 604,
-    "timeWeek": 557,
-    "timeMonth": 524,
+    "time": 528,
+    "timeDay": 634,
+    "timeWeek": 552,
+    "timeMonth": 531,
     "timeYear": 524,
     "dailyMinutesDown": {
       "2026-08-14": 126,
@@ -465,13 +457,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 269,
-    "timeDay": 322,
-    "timeWeek": 228,
-    "timeMonth": 233,
+    "timeDay": 73,
+    "timeWeek": 219,
+    "timeMonth": 226,
     "timeYear": 272,
-    "dailyMinutesDown": {
-      "2025-12-26": 20
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Omake",
@@ -485,13 +475,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 232,
-    "timeDay": 289,
+    "timeDay": 123,
     "timeWeek": 268,
-    "timeMonth": 248,
+    "timeMonth": 243,
     "timeYear": 218,
-    "dailyMinutesDown": {
-      "2025-12-26": 21
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Patch",
@@ -499,15 +487,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/patch.thwiki.cc.ico",
     "slug": "patch",
     "status": "up",
-    "uptime": "81.61%",
+    "uptime": "81.62%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "83.24%",
+    "uptimeYear": "83.51%",
     "time": 583,
-    "timeDay": 845,
-    "timeWeek": 535,
-    "timeMonth": 613,
+    "timeDay": 620,
+    "timeWeek": 553,
+    "timeMonth": 609,
     "timeYear": 585,
     "dailyMinutesDown": {
       "2026-02-23": 967,
@@ -569,7 +557,6 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
       "2026-08-15": 6,
       "2026-08-25": 25,
       "2026-10-04": 681,
@@ -589,9 +576,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.86%",
     "time": 163,
-    "timeDay": 81,
-    "timeWeek": 207,
-    "timeMonth": 257,
+    "timeDay": 74,
+    "timeWeek": 195,
+    "timeMonth": 256,
     "timeYear": 175,
     "dailyMinutesDown": {
       "2026-01-26": 18,
@@ -612,13 +599,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 454,
-    "timeDay": 171,
-    "timeWeek": 453,
-    "timeMonth": 455,
+    "timeDay": 430,
+    "timeWeek": 479,
+    "timeMonth": 460,
     "timeYear": 454,
-    "dailyMinutesDown": {
-      "2025-12-26": 21
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "TohoMoe",
@@ -632,13 +617,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 382,
-    "timeDay": 1195,
-    "timeWeek": 579,
-    "timeMonth": 425,
+    "timeDay": 71,
+    "timeWeek": 532,
+    "timeMonth": 423,
     "timeYear": 376,
-    "dailyMinutesDown": {
-      "2025-12-26": 21
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Static Wiki",
@@ -652,10 +635,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.58%",
     "time": 270,
-    "timeDay": 642,
+    "timeDay": 93,
     "timeWeek": 340,
     "timeMonth": 302,
-    "timeYear": 274,
+    "timeYear": 272,
     "dailyMinutesDown": {
       "2026-01-20": 26,
       "2026-01-26": 17,
